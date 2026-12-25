@@ -564,14 +564,14 @@ bcrypt = ["bcrypt"]
 
 [[package]]
 name = "django-auditlog"
-version = "3.4.2"
+version = "3.4.3"
 description = "Audit log app for Django"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "django_auditlog-3.4.2-py3-none-any.whl", hash = "sha256:7fa9db632da82d617dd51060736c436aa607c5a7f8cf180fec08a17ebbefa01d"},
-    {file = "django_auditlog-3.4.2.tar.gz", hash = "sha256:c4682982f2a7e18867a0893b4242fcc1608ed8256a1ddf885b5f80120addc2a3"},
+    {file = "django_auditlog-3.4.3-py3-none-any.whl", hash = "sha256:7cf0b778da96e40708221e0aae8a04eb490d0b8370261a007d018e97cc3e00b0"},
+    {file = "django_auditlog-3.4.3.tar.gz", hash = "sha256:c1dd5c312ca5cca9612dfea200ce4ebc1e3b1fba7aad99688d9bd5c0a6badd17"},
 ]
 
 [package.dependencies]
@@ -647,14 +647,14 @@ drf = ["djangorestframework"]
 
 [[package]]
 name = "django-guardian"
-version = "3.5.3"
+version = "3.5.4"
 description = "Per object permissions for Django"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "django_guardian-3.5.3-py3-none-any.whl", hash = "sha256:c79911fd791842c4d0d11766c69007a6d29fa23cf58a58b01a1b44f9af9a5a02"},
-    {file = "django_guardian-3.5.3.tar.gz", hash = "sha256:049cbc325643b4d3c7a9f35400d3a811f315730b61e2e8c55bbcc1abeb1ed13c"},
+    {file = "django_guardian-3.5.4-py3-none-any.whl", hash = "sha256:ca575e9411ea3e36bd61fbdf78b26e2f8cfc63522c8b15f51b8a418e599621ed"},
+    {file = "django_guardian-3.5.4.tar.gz", hash = "sha256:a9d18c85f1c726595e8e4cb992058b229fcd3a0ee62ff9e7d12cfbc3dbac4f71"},
 ]
 
 [package.dependencies]
@@ -1841,4 +1841,4 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.13"
-content-hash = "7275b02a44390475daf64a718d7e6411e34d0fd322b1875dd3c3d5dccac90b15"
+content-hash = "71d76887f793c387e9fa7b392eaca2789c2685b50549793dc745d952433b4cfe"

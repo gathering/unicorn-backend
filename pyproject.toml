@@ -23,7 +23,7 @@ djangorestframework = "~3.18.3"
 django-cors-headers = "~4.9.0"
 django-debug-toolbar = "~6.3.0"
 django-filter = "~25.2.0"
-django-guardian = "~3.5.3"
+django-guardian = "~3.5.4"
 djangorestframework-guardian = "~0.4.0"
 django-oauth-toolkit = "~3.4.2"
 drf-writable-nested = "==0.7.2"
@@ -36,7 +36,7 @@ django-tailwind = "~4.6.0"
 drf-spectacular = "~0.30.0"
 django-redis = "~6.0.0"
 pillow = "^13.0.0"
-django-auditlog = "~3.4.2"
+django-auditlog = "~3.4.3"
 psycopg = { extras = ["binary"], version = "^3.3.10" }
 
 
